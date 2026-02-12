@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Kaye Sketch | Website</title>
+</head>
+<body>
+    <!-- Header and Navbar -->
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">Kaye Sketch</h2>
+            </a>
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#imgSec" class="nav-link">Portraits</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#footerContact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    
+    <main>
+       <!-- Hero section with video background -->
+<section class="hero-section">
+    <div class="video-background">
+        <video autoplay muted loop id="hero-video">
+            <source src="Images/bgVideo.mp4" type="video/mp4">
+            
+        </video>
+    </div>
+    <div class="section-content hero-content">
+        <div class="hero-details">
+            <h2 class="title">Customize Now</h2>
+            <h3 class="subtitle">Capturing Stories, One Portrait at a Time</h3>
+            <p class="description"> Timeless portraits that reflect your essence with artistry and precision.</p>
+            <div class="buttons">
+                <a href="#" class="button order-now">Customize Now</a>
+                <a href="#" class="button order-now">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <img src="Images/logoKs.png" alt="Hero" class="hero-image">
+        </div>
+    </div>
+</section>
+
+        <!-- Image Gallery Section -->
+        <section class="image-gallery-section" id="imgSec">
+            <div class="section-content">
+                <h2 class="gallery-title">Portraits</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="Images/img1.jpg" alt="Image 1" class="gallery-image">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="Images/img2.jpg" alt="Image 2" class="gallery-image">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="Images/img3.jpg" alt="Image 3" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer section-->
+    <footer class="footer">
+        <div class="container" id="footerContact">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Kaye Sketch</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Our services</a></li>
+                        <li><a href="#">privacy policy</a></li>
+                        <li><a href="#">affiliate program</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">shipping</a></li>
+                        <li><a href="#">returns</a></li>
+                        <li><a href="#">order status</a></li>
+                        <li><a href="#">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Portraits</h4>
+                    <ul>
+                        <li><a href="#">Self-Portrait</a></li>
+                        <li><a href="#">Couple</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                        <li><a href="#">Candid</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+   </footer>
+    <script src="script.js"></script>
+</body>
+</html>
